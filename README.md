@@ -1,4 +1,4 @@
-# 🏠 Household Expense Management and Analysis Using PostgreSQL
+# 🏠 Household Expense for three months Management and Analysis Using PostgreSQL
 
 ## 📌 1. Project Overview
 
